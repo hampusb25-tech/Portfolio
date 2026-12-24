@@ -1,108 +1,473 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hampus Bergström | Game Design Portfolio</title>
-  <meta name="description" content="Explore Hampus Bergström’s game design projects, from branching horror stories to gameplay feedback for My Micronation.">
-  <link rel="icon" href="images/fox.webp">
-  <link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Hampus Bergström's game design portfolio, projects, experience and creative journey.">
+
+    <title>Hampus Bergström | Game Design Portfolio</title>
+
+    <link rel="icon" href="images/fox.webp">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body id="home">
-  <a class="skip" href="#main">Skip to content</a>
-  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
-    <symbol id="insta" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.5" cy="6.5" r=".6"/></symbol>
-    <symbol id="x" viewBox="0 0 24 24"><path d="M3 3h5l13 18h-5zM21 3l-7.5 8M3 21l7.5-8"/></symbol>
-    <symbol id="discord" viewBox="0 0 24 24"><path d="M8 5a14 14 0 0 0-4 1Q1 11 2 17l5 2 1-2m8-12 4 1q3 5 2 11l-5 2-1-2M6 8q6-3 12 0M6 16q6 3 12 0"/><circle cx="8.5" cy="12" r="1"/><circle cx="15.5" cy="12" r="1"/></symbol>
-  </svg>
-  <header>
-    <div class="wrap bar">
-      <a class="logo" href="#home" aria-label="Hampus Bergström home">HB<span>✦</span></a>
-      <nav aria-label="Main">
-        <a href="#home">Home</a><a href="#about">About</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact</a>
-        <a href="documents/Hampus_Bergstrom_CV.pdf" target="_blank" rel="noopener">CV ↗</a>
-      </nav>
-      <div class="social">
-        <a href="#contact" aria-label="Discord username"><svg><use href="#discord"/></svg></a>
-        <a href="https://www.instagram.com/hampusbergstrom2004/" aria-label="Instagram"><svg><use href="#insta"/></svg></a>
-        <a href="https://x.com/H4mpstrSE" aria-label="X"><svg><use href="#x"/></svg></a>
-        <a href="mailto:hampusb25@gmail.com" aria-label="Email"><svg><use href="#mail"/></svg></a>
-      </div>
-    </div>
-  </header>
-  <main id="main">
-    <section class="hero" aria-labelledby="name">
-      <div class="wrap intro">
-        <div>
-          <div class="role">Aspiring Game Designer</div>
-          <h1 id="name">Hampus<br><span>Bergström</span></h1>
-          <p>I design game systems and stories where the choices you make change what you can do next.</p>
-          <div class="actions">
-            <a class="button primary" href="#portfolio">View portfolio <span>↓</span></a>
-            <a class="button" href="documents/Hampus_Bergstrom_CV.pdf" target="_blank" rel="noopener">View CV <span>↗</span></a>
-          </div>
+
+    <!-- Tillgänglighet -->
+    <a href="#main" class="skip">Skip to content</a>
+
+    <!-- Ikoner för sociala medier -->
+    <svg class="symbols" aria-hidden="true">
+
+        <!-- E-post -->
+        <symbol id="mail" viewBox="0 0 24 24">
+            <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+            <path d="M3 6 L12 13 L21 6"></path>
+        </symbol>
+
+        <!-- Instagram -->
+        <symbol id="insta" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4.3"></circle>
+            <circle cx="17.5" cy="6.5" r="0.6"></circle>
+        </symbol>
+
+        <!-- X -->
+        <symbol id="x" viewBox="0 0 24 24">
+            <path d="M3 3 H8 L21 21 H16 Z"></path>
+            <path d="M21 3 L13.5 11"></path>
+            <path d="M3 21 L10.5 13"></path>
+        </symbol>
+
+        <!-- Discord -->
+        <symbol id="discord" viewBox="0 0 24 24">
+            <path d="M8 5 A14 14 0 0 0 4 6 Q1 11 2 17
+                     L7 19 L8 17 M16 5 L20 6
+                     Q23 11 22 17 L17 19 L16 17
+                     M6 8 Q12 5 18 8 M6 16 Q12 19 18 16">
+            </path>
+
+            <circle cx="8.5" cy="12" r="1"></circle>
+            <circle cx="15.5" cy="12" r="1"></circle>
+        </symbol>
+
+    </svg>
+
+    <!-- Header -->
+    <header>
+
+        <div class="wrap bar">
+
+            <!-- Logotyp -->
+            <a href="#home" class="logo"
+               aria-label="Hampus Bergström Home">
+                HB<span>✦</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav id="main-nav" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+
+                <a href="documents/Hampus_Bergstrom_CV.pdf"
+                   target="_blank"
+                   rel="noopener">
+                    CV ↗
+                </a>
+            </nav>
+
+            <!-- Sociala medier -->
+            <div class="social">
+
+                <a href="#contact" aria-label="Discord">
+                    <svg aria-hidden="true">
+                        <use href="#discord"></use>
+                    </svg>
+                </a>
+
+                <a href="https://www.instagram.com/hampusbergstrom2004/"
+                   target="_blank"
+                   rel="noopener"
+                   aria-label="Instagram">
+
+                    <svg aria-hidden="true">
+                        <use href="#insta"></use>
+                    </svg>
+
+                </a>
+
+                <a href="https://x.com/H4mpstrSE"
+                   target="_blank"
+                   rel="noopener"
+                   aria-label="X">
+
+                    <svg aria-hidden="true">
+                        <use href="#x"></use>
+                    </svg>
+
+                </a>
+
+                <a href="mailto:hampusb25@gmail.com"
+                   aria-label="Email">
+
+                    <svg aria-hidden="true">
+                        <use href="#mail"></use>
+                    </svg>
+
+                </a>
+
+            </div>
+
         </div>
-        <div class="avatar">
-          <img src="images/fox.webp" alt="Hampus’s profile picture, a white fox among cherry blossoms">
-          <i aria-hidden="true">✦</i><i aria-hidden="true">✦</i>
+
+    </header>
+
+    <main id="main">
+
+        <!-- Välkomstsektion -->
+        <section class="hero">
+
+            <div class="wrap intro">
+
+                <!-- Presentation -->
+                <div>
+
+                    <div class="role">
+                        Aspiring Game Designer
+                    </div>
+
+                    <h1>
+                        Hampus<br>
+                        <span>Bergström</span>
+                    </h1>
+
+                    <p>
+                        I design game systems and stories where the choices
+                        you make change what you can do next.
+                    </p>
+
+                    <!-- Knappar för portfolio och CV -->
+                    <div class="actions">
+
+                        <a href="#portfolio" class="button primary">
+                            View portfolio <span>↓</span>
+                        </a>
+
+                        <a href="documents/Hampus_Bergstrom_CV.pdf"
+                           class="button"
+                           target="_blank"
+                           rel="noopener">
+                            View CV <span>↗</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Profilbild -->
+                <div class="avatar">
+
+                    <img src="images/fox.webp"
+                         alt="A white fox surrounded by cherry blossoms">
+
+                    <!-- Dekorativa stjärnor -->
+                    <i aria-hidden="true">✦</i>
+                    <i aria-hidden="true">✦</i>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Om mig -->
+        <section class="wrap block" id="about">
+
+            <h2>Who am I?</h2>
+
+            <div class="about">
+
+                <!-- Personlig presentation -->
+                <div>
+
+                    <p>
+                        My journey into gaming began in 2008, when I played
+                        my very first game on my oldest sister's laptop.
+                        I've been hooked ever since. Over the years, my
+                        curiosity about how my favourite games were made
+                        grew into a passion for game development.
+                        What fascinated me most was the possibility of
+                        turning dreams and imagination into worlds that
+                        others could experience.
+                    </p>
+
+                    <p>
+                        As an aspiring Game Designer, I'm particularly
+                        drawn to gameplay design, narrative design,
+                        combat systems and worldbuilding. I enjoy taking
+                        a simple idea and continuously developing it into
+                        something meaningful. I believe great games should
+                        be fun and fair, while having the power to make
+                        players laugh, feel frustrated, experience sadness
+                        and reflect on their decisions.
+                    </p>
+
+                    <p>
+                        I'm a creative, adaptable and quick learner who
+                        enjoys sharing ideas and building upon the
+                        perspectives of others. Alongside my personal
+                        projects, I contribute to my girlfriend's game
+                        development by helping refine mechanics and make
+                        design decisions.
+                    </p>
+
+                    <p>
+                        My long-term ambition is to create an immersive
+                        open-world game with a deeply engaging story that
+                        stays with players long after they've finished
+                        playing.
+                    </p>
+
+                </div>
+
+                <!-- Bildgalleri -->
+                <div class="photos">
+
+                    <!-- Porträttbild -->
+                    <a href="images/portrait.webp"
+                       target="_blank"
+                       rel="noopener">
+
+                        <img src="images/portrait.webp"
+                             alt="Portrait of Hampus Bergström"
+                             loading="lazy">
+
+                    </a>
+
+                    <!-- Bild från Japan -->
+                    <a href="images/festival.webp"
+                       target="_blank"
+                       rel="noopener">
+
+                        <img src="images/festival.webp"
+                             alt="Hampus wearing a yukata in Japan"
+                             loading="lazy">
+
+                    </a>
+
+                    <!-- Bild från bambuskogen -->
+                    <a href="images/bamboo.webp"
+                       target="_blank"
+                       rel="noopener">
+
+                        <img src="images/bamboo.webp"
+                             alt="Hampus and his girlfriend in a bamboo forest"
+                             loading="lazy">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Portfolio -->
+        <section class="wrap block" id="portfolio">
+
+            <h2>Portfolio</h2>
+
+            <div class="projects">
+
+                <!-- The City of Tales -->
+                <article>
+
+                    <small>Narrative Design</small>
+
+                    <h3>The City of Tales</h3>
+
+                    <p>
+                        A psychological horror and mystery game concept
+                        where players explore an abandoned city and
+                        uncover the memories of three strangers through
+                        nine personal objects.
+                    </p>
+
+                    <p>
+                        I designed the core gameplay loop, branching
+                        narratives, character backgrounds and multiple
+                        endings, with a focus on emotional storytelling
+                        and meaningful player choices.
+                    </p>
+
+                    <a href="documents/The_City_of_Tales.docx" download>
+                        Game Design Document ↓
+                    </a>
+
+                </article>
+
+                <!-- My Micronation -->
+                <article>
+
+                    <small>Gameplay Feedback</small>
+
+                    <h3>My Micronation</h3>
+
+                    <p>
+                        I contributed to the development of My Micronation
+                        by providing feedback and suggestions for the
+                        main menu, tutorial screen and overall gameplay
+                        experience.
+                    </p>
+
+                    <p>
+                        One of my suggestions was to keep the timer
+                        paused until the game begins, allowing players
+                        to prepare without losing valuable time.
+                    </p>
+
+                    <a href="https://unityroom.com/games/mymicronation"
+                       target="_blank"
+                       rel="noopener">
+                        Play on Unityroom ↗
+                    </a>
+
+                </article>
+
+                <!-- Cursed Dolls -->
+                <article>
+
+                    <small>Collaborative Design</small>
+
+                    <h3>Cursed Dolls</h3>
+
+                    <p>
+                        A collaborative horror puzzle game project
+                        involving a young maid, a mysterious mansion
+                        and four cursed dolls.
+                    </p>
+
+                    <p>
+                        I contributed to the game's narrative, item lore,
+                        gameplay mechanics and design decisions,
+                        helping connect the story with the player's
+                        objectives.
+                    </p>
+
+                    <!-- Ytterligare information om spelet -->
+                    <details>
+
+                        <summary>How the puzzle works</summary>
+
+                        <p>
+                            Players must discover personal belongings
+                            scattered throughout the mansion and return
+                            them to their rightful owners to purify the
+                            four cursed dolls.
+                        </p>
+
+                        <p>
+                            A mysterious pocket watch allows the player
+                            to freeze a doll for three seconds, creating
+                            a brief opportunity to act.
+                        </p>
+
+                    </details>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Kontaktinformation -->
+        <section class="wrap block" id="contact">
+
+            <h2>Contact me</h2>
+
+            <div class="contacts">
+
+                <!-- E-post -->
+                <a href="mailto:hampusb25@gmail.com">
+
+                    <svg aria-hidden="true">
+                        <use href="#mail"></use>
+                    </svg>
+
+                    hampusb25@gmail.com
+
+                </a>
+
+                <!-- Discord -->
+                <span title="Discord username">
+
+                    <svg role="img" aria-label="Discord">
+                        <use href="#discord"></use>
+                    </svg>
+
+                    H4mpstr2004
+
+                </span>
+
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/hampusbergstrom2004/"
+                   target="_blank"
+                   rel="noopener">
+
+                    <svg role="img" aria-label="Instagram">
+                        <use href="#insta"></use>
+                    </svg>
+
+                    hampusbergstrom2004
+
+                </a>
+
+                <!-- X -->
+                <a href="https://x.com/H4mpstrSE"
+                   target="_blank"
+                   rel="noopener">
+
+                    <svg role="img" aria-label="X">
+                        <use href="#x"></use>
+                    </svg>
+
+                    H4mpstrSE
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="wrap bar">
+
+            <!-- Copyright -->
+            <span>
+                © 2026 Hampus Bergström. All rights reserved.
+            </span>
+
+            <!-- Ladda ned CV -->
+            <a href="documents/Hampus_Bergstrom_CV.pdf" download>
+                Download CV (PDF) ↓
+            </a>
+
+            <!-- Tillbaka till toppen -->
+            <a href="#home">
+                Back to top ↑
+            </a>
+
         </div>
-      </div>
-    </section>
-    <section class="wrap block" id="about">
-      <h2>Who am I?</h2>
-      <div class="about">
-        <div>
-          <p>I played my first game in 2008 on my oldest sister’s laptop. I’ve been hooked ever since. Eventually, I started looking into how my favourite games were made. That’s when I realised I could turn the worlds in my head into places other people could explore.</p>
-          <p>When I start a project, I ask what the player will actually do and what I can realistically build. Then I work out how the world, enemies and story fit together. I want a tough encounter to feel fair, even when it takes a few tries.</p>
-          <p>Alongside my own projects, I help my girlfriend develop her games. We compare ideas, talk through what feels frustrating and look for small changes that make playing more fun.</p>
-        </div>
-        <div class="photos">
-          <a href="images/portrait.webp"><img src="images/portrait.webp" alt="Hampus at home"></a>
-          <a href="images/festival.webp"><img src="images/festival.webp" alt="Hampus beside a festival portrait"></a>
-          <a href="images/bamboo.webp"><img src="images/bamboo.webp" alt="Hampus and his girlfriend in a bamboo grove"></a>
-        </div>
-      </div>
-    </section>
-    <section class="wrap block" id="portfolio">
-      <h2>Portfolio</h2>
-      <div class="projects">
-        <article>
-          <small>Narrative design</small>
-          <h3>The City of Tales</h3>
-          <p>Nine objects in an empty city lead into three strangers’ memories. I mapped how each choice changes the clues, conversations and endings available to the player.</p>
-          <a href="documents/The_City_of_Tales.docx" download>Game design document (DOCX) ↓</a>
-        </article>
-        <article>
-          <small>Gameplay feedback</small>
-          <h3>My Micronation</h3>
-          <p>I suggested changes to the main menu and tutorial screen, including keeping the timer paused until play begins so players can get ready without losing time.</p>
-          <a href="https://unityroom.com/games/mymicronation" target="_blank" rel="noopener">Play on Unityroom ↗</a>
-        </article>
-        <article>
-          <small>Collaborative design</small>
-          <h3>Cursed dolls puzzle</h3>
-          <p>I helped connect four cursed dolls to their lost belongings through item stories. A pocket watch lets the player freeze a doll for three seconds.</p>
-          <details><summary>How the puzzle works</summary><p>The player follows clues to match each item to its owner. Returning the red bonnet to the red doll, for example, breaks her curse.</p></details>
-        </article>
-      </div>
-    </section>
-    <section id="contact" class="wrap block">
-      <h2>Contact me</h2>
-      <div class="contacts">
-        <a href="mailto:hampusb25@gmail.com"><svg><use href="#mail"/></svg>hampusb25@gmail.com</a>
-        <span title="Discord username"><svg aria-label="Discord"><use href="#discord"/></svg>H4mpstr2004</span>
-        <a href="https://www.instagram.com/hampusbergstrom2004/"><svg aria-label="Instagram"><use href="#insta"/></svg>hampusbergstrom2004</a>
-        <a href="https://x.com/H4mpstrSE"><svg aria-label="X"><use href="#x"/></svg>H4mpstrSE</a>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <div class="wrap bar">
-      <span>© 2026 Hampus Bergström</span>
-      <a href="documents/Hampus_Bergstrom_CV.pdf" download>Download CV (PDF) ↓</a>
-      <a href="#home">Back to top ↑</a>
-    </div>
-  </footer>
+
+    </footer>
+
 </body>
+
 </html>
